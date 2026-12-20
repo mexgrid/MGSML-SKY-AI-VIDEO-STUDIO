@@ -1,3 +1,9 @@
+বুঝতে পেরেছি। দুঃখিত, আগে আপনার সুবিধামতো দিতে পারিনি।
+
+এবার কোনো ছবি, প্রিভিউ বা ডিজাইন দেখাচ্ছি না। নিচে সরাসরি HTML কোড দিচ্ছি। কোডের বক্সের Copy আইকনে চাপ দিয়ে সম্পূর্ণ কোড কপি করবেন।
+
+ফাইলের নাম: `index.html`
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -5,10 +11,420 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MGSML SKY AI VIDEO STUDIO</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#080d1c;color:#fff}
+header{padding:20px;background:#111a30;text-align:center;border-bottom:1px solid #30415f}
+header h1{color:#00d9ff;font-size:24px}
+header p{color:#aab8d0;margin-top:8px}
+.container{max-width:1100px;margin:auto;padding:20px}
+.welcome{background:linear-gradient(120deg,#12336a,#25144d);padding:25px;border-radius:15px;margin-bottom:20px}
+.welcome h2{margin-bottom:10px}
+.welcome p{line-height:1.6;color:#d5e2ff}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+button{padding:12px 16px;border:0;border-radius:8px;background:#2878ff;color:white;font-weight:bold;cursor:pointer}
+nav button{background:#192744}
+nav button.active{background:#2878ff}
+.card{background:#111a30;border:1px solid #293957;padding:20px;border-radius:12px;margin-bottom:18px}
+.card h2,.card h3{margin-bottom:15px}
+label{display:block;color:#aab8d0;margin:14px 0 7px}
+input,select,textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #30415f;background:#091226;color:white;font-size:15px}
+textarea{min-height:120px;resize:vertical;line-height:1.5}
+.full{width:100%;margin-top:15px}
+.secondary{background:#293957;margin-top:10px}
+.danger{background:#a52c45;margin-top:10px}
+.small{font-size:13px;color:#aab8d0;line-height:1.6;margin-top:12px}
+.tab{display:none}
+.tab.active{display:block}
+.preview{background:#050914;border:1px solid #30415f;border-radius:10px;padding:35px;text-align:center;margin-top:15px;color:#00d9ff}
+.notice{background:#292211;border:1px solid #79602a;color:#ffe2a1;padding:14px;border-radius:9px;margin-top:15px;line-height:1.6;font-size:13px}
+.project{background:#192744;padding:15px;border-radius:9px;margin-top:12px}
+footer{text-align:center;padding:25px;color:#aab8d0;border-top:1px solid #30415f;font-size:13px}
+</style>
 </head>
 <body>
+
+<header>
 <h1>MGSML SKY AI VIDEO STUDIO</h1>
-<p>Welcome to MGSML SKY AI VIDEO STUDIO.</p>
+<p>Your Creative AI Video Studio</p>
+</header>
+
+<div class="container">
+
+<section class="welcome">
+<h2>Welcome to MGSML SKY</h2>
+<p>Create video scripts, configure presenters, plan scenes and manage your video projects from one studio.</p>
+</section>
+
+<nav>
+<button class="active" onclick="openTab('dashboard',this)">Dashboard</button>
+<button onclick="openTab('script',this)">AI Script</button>
+<button onclick="openTab('avatar',this)">Avatar</button>
+<button onclick="openTab('studio',this)">Video Studio</button>
+<button onclick="openTab('projects',this)">My Projects</button>
+</nav>
+
+<section id="dashboard" class="tab active">
+<div class="card">
+<h2>Studio Dashboard</h2>
+<p class="small">Welcome to your MGSML SKY AI Video Studio.</p>
+<button class="full" onclick="openTabById('script')">Create Video Script</button>
+<button class="full" onclick="openTabById('avatar')">Configure Avatar</button>
+<button class="full" onclick="openTabById('studio')">Open Video Studio</button>
+<button class="full" onclick="openTabById('projects')">My Saved Projects</button>
+</div>
+<div class="notice">
+This is the first front-end version. Real AI video generation, talking avatars, voice generation and MP4 rendering require an AI API and a video-processing backend.
+</div>
+</section>
+
+<section id="script" class="tab">
+<div class="card">
+<h2>AI Script Writer</h2>
+
+<label>Video Title</label>
+<input id="title" placeholder="Enter your video title">
+
+<label>Video Topic</label>
+<textarea id="topic" placeholder="Describe your video topic"></textarea>
+
+<label>Language</label>
+<select id="language">
+<option>English</option>
+<option>Bengali</option>
+<option>Hindi</option>
+</select>
+
+<label>Video Style</label>
+<select id="style">
+<option>Professional Announcement</option>
+<option>Promotional Video</option>
+<option>Educational Video</option>
+<option>Motivational Video</option>
+<option>News Presentation</option>
+</select>
+
+<label>Video Duration</label>
+<select id="duration">
+<option>30 Seconds</option>
+<option>1 Minute</option>
+<option>2 Minutes</option>
+<option>5 Minutes</option>
+</select>
+
+<button class="full" onclick="generateScript()">Generate Script</button>
+
+<label>Generated Script</label>
+<textarea id="output" placeholder="Your script will appear here"></textarea>
+
+<button class="full" onclick="copyScript()">Copy Script</button>
+<button class="full secondary" onclick="saveProject()">Save Project</button>
+<button class="full secondary" onclick="downloadScript()">Download TXT</button>
+
+<p class="small">This version creates a basic script template. Connect an AI service for genuine AI-generated scripts.</p>
+</div>
+</section>
+
+<section id="avatar" class="tab">
+<div class="card">
+<h2>Avatar Settings</h2>
+
+<label>Presenter Type</label>
+<select id="presenter">
+<option>Professional Male Presenter</option>
+<option>Professional Female Presenter</option>
+<option>Business Presenter</option>
+<option>News Presenter</option>
+<option>Custom Avatar</option>
+</select>
+
+<label>Appearance</label>
+<select id="appearance">
+<option>Professional Suit</option>
+<option>Business Casual</option>
+<option>Modern Outfit</option>
+<option>Traditional Outfit</option>
+</select>
+
+<label>Avatar Action</label>
+<select id="action">
+<option>Standing and Speaking</option>
+<option>Walking and Speaking</option>
+<option>Hand Gestures</option>
+<option>Presenting on Screen</option>
+</select>
+
+<label>Voice Style</label>
+<select id="voice">
+<option>Professional</option>
+<option>Friendly</option>
+<option>Energetic</option>
+<option>Calm</option>
+</select>
+
+<button class="full" onclick="saveAvatar()">Save Avatar Settings</button>
+<p id="avatarMessage" class="small"></p>
+</div>
+</section>
+
+<section id="studio" class="tab">
+<div class="card">
+<h2>Video Studio</h2>
+<div class="preview">
+<h2>VIDEO PREVIEW</h2>
+<p>Your generated video preview will appear here.</p>
+</div>
+
+<label>Video Format</label>
+<select id="format">
+<option>16:9 Landscape</option>
+<option>9:16 Vertical</option>
+<option>1:1 Square</option>
+</select>
+
+<label>Background</label>
+<select id="background">
+<option>Modern Technology</option>
+<option>Corporate Office</option>
+<option>Digital Blue</option>
+<option>News Studio</option>
+</select>
+
+<label>Subtitles</label>
+<select id="subtitles">
+<option>Enable Subtitles</option>
+<option>Disable Subtitles</option>
+</select>
+
+<label>Background Music</label>
+<select id="music">
+<option>Corporate Music</option>
+<option>Technology Music</option>
+<option>Motivational Music</option>
+<option>No Music</option>
+</select>
+
+<label>Upload Logo</label>
+<input type="file" id="logo" accept="image/*">
+
+<label>Upload Background Image</label>
+<input type="file" id="backgroundImage" accept="image/*">
+
+<button class="full" onclick="saveVideoSettings()">Save Video Settings</button>
+<p id="videoMessage" class="small"></p>
+
+<div class="notice">Actual video generation and MP4 export require a connected video rendering service. They are not active yet.</div>
+</div>
+</section>
+
+<section id="projects" class="tab">
+<div class="card">
+<h2>My Projects</h2>
+<div id="projectList">
+<p class="small">No saved projects yet.</p>
+</div>
+<button class="full danger" onclick="clearProjects()">Delete All Projects</button>
+</div>
+</section>
+
+</div>
+
+<footer>
+<strong>MGSML SKY AI VIDEO STUDIO</strong><br>
+© 2026 MGSML SKY. All Rights Reserved.
+</footer>
+
+<script>
+function openTab(id,button){
+document.querySelectorAll('.tab').forEach(function(tab){
+tab.classList.remove('active');
+});
+document.querySelectorAll('nav button').forEach(function(btn){
+btn.classList.remove('active');
+});
+document.getElementById(id).classList.add('active');
+if(button){button.classList.add('active');}
+if(id==='projects'){loadProjects();}
+}
+
+function openTabById(id){
+var buttons=document.querySelectorAll('nav button');
+buttons.forEach(function(btn){
+if(btn.getAttribute('onclick').includes("'"+id+"'")){
+openTab(id,btn);
+}
+});
+}
+
+function generateScript(){
+var title=document.getElementById('title').value.trim();
+var topic=document.getElementById('topic').value.trim();
+var language=document.getElementById('language').value;
+var style=document.getElementById('style').value;
+var duration=document.getElementById('duration').value;
+
+if(!title || !topic){
+alert('Please enter the video title and topic.');
+return;
+}
+
+var script='';
+
+if(language==='English'){
+script='VIDEO TITLE: '+title+
+'\nSTYLE: '+style+
+'\nDURATION: '+duration+
+'\n\nHello everyone!\n\nWelcome to MGSML SKY.\n\n'+
+topic+
+'\n\nStay connected with MGSML SKY for more updates and announcements.\n\nThank you for watching!';
+}else if(language==='Bengali'){
+script='ভিডিওর নাম: '+title+
+'\nধরন: '+style+
+'\nসময়: '+duration+
+'\n\nসবাইকে স্বাগতম MGSML SKY-তে।\n\n'+
+topic+
+'\n\nআরও আপডেট পেতে MGSML SKY-এর সঙ্গে যুক্ত থাকুন।\n\nধন্যবাদ।';
+}else{
+script='वीडियो का नाम: '+title+
+'\nशैली: '+style+
+'\nसमय: '+duration+
+'\n\nनमस्कार दोस्तों! MGSML SKY में आपका स्वागत है।\n\n'+
+topic+
+'\n\nअधिक जानकारी के लिए MGSML SKY से जुड़े रहें।\n\nधन्यवाद।';
+}
+
+document.getElementById('output').value=script;
+}
+
+function copyScript(){
+var output=document.getElementById('output');
+if(!output.value){
+alert('Generate a script first.');
+return;
+}
+output.select();
+document.execCommand('copy');
+alert('Script copied.');
+}
+
+function saveProject(){
+var title=document.getElementById('title').value.trim();
+var script=document.getElementById('output').value;
+
+if(!title || !script){
+alert('Please generate a script first.');
+return;
+}
+
+var projects=JSON.parse(localStorage.getItem('mgsmlProjects')||'[]');
+projects.push({
+title:title,
+script:script,
+date:new Date().toLocaleString()
+});
+localStorage.setItem('mgsmlProjects',JSON.stringify(projects));
+alert('Project saved successfully.');
+}
+
+function downloadScript(){
+var script=document.getElementById('output').value;
+if(!script){
+alert('Generate a script first.');
+return;
+}
+var blob=new Blob([script],{type:'text/plain'});
+var url=URL.createObjectURL(blob);
+var link=document.createElement('a');
+link.href=url;
+link.download='MGSML-SKY-Script.txt';
+link.click();
+URL.revokeObjectURL(url);
+}
+
+function loadProjects(){
+var projects=JSON.parse(localStorage.getItem('mgsmlProjects')||'[]');
+var list=document.getElementById('projectList');
+list.innerHTML='';
+
+if(projects.length===0){
+list.innerHTML='<p class="small">No saved projects yet.</p>';
+return;
+}
+
+projects.forEach(function(project,index){
+var item=document.createElement('div');
+item.className='project';
+
+var heading=document.createElement('h3');
+heading.textContent=project.title;
+
+var date=document.createElement('p');
+date.className='small';
+date.textContent=project.date;
+
+var open=document.createElement('button');
+open.textContent='Open Script';
+open.className='full';
+open.onclick=function(){
+document.getElementById('title').value=project.title;
+document.getElementById('output').value=project.script;
+openTabById('script');
+};
+
+var remove=document.createElement('button');
+remove.textContent='Delete';
+remove.className='full danger';
+remove.onclick=function(){
+deleteProject(index);
+};
+
+item.appendChild(heading);
+item.appendChild(date);
+item.appendChild(open);
+item.appendChild(remove);
+list.appendChild(item);
+});
+}
+
+function deleteProject(index){
+var projects=JSON.parse(localStorage.getItem('mgsmlProjects')||'[]');
+projects.splice(index,1);
+localStorage.setItem('mgsmlProjects',JSON.stringify(projects));
+loadProjects();
+}
+
+function clearProjects(){
+if(confirm('Delete all saved projects?')){
+localStorage.removeItem('mgsmlProjects');
+loadProjects();
+}
+}
+
+function saveAvatar(){
+var settings={
+presenter:document.getElementById('presenter').value,
+appearance:document.getElementById('appearance').value,
+action:document.getElementById('action').value,
+voice:document.getElementById('voice').value
+};
+localStorage.setItem('mgsmlAvatar',JSON.stringify(settings));
+document.getElementById('avatarMessage').textContent='Avatar settings saved in this browser.';
+}
+
+function saveVideoSettings(){
+var settings={
+format:document.getElementById('format').value,
+background:document.getElementById('background').value,
+subtitles:document.getElementById('subtitles').value,
+music:document.getElementById('music').value
+};
+localStorage.setItem('mgsmlVideoSettings',JSON.stringify(settings));
+document.getElementById('videoMessage').textContent='Video settings saved in this browser.';
+}
+</script>
+
 </body>
 </html>
 ```
+
+এটি সম্পূর্ণ HTML ফাইল। কপি করে GitHub-এর `index.html`-এ বসান।
