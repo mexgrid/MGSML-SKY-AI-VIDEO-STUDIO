@@ -1,8 +1,10 @@
-বুঝতে পেরেছি। দুঃখিত, আগে আপনার সুবিধামতো দিতে পারিনি।
+Worked for a few seconds
 
-এবার কোনো ছবি, প্রিভিউ বা ডিজাইন দেখাচ্ছি না। নিচে সরাসরি HTML কোড দিচ্ছি। কোডের বক্সের Copy আইকনে চাপ দিয়ে সম্পূর্ণ কোড কপি করবেন।
+ঠিক আছে! নিচে আমাদের আগের তৈরি উন্নত MGSML SKY AI VIDEO STUDIO-এর সম্পূর্ণ HTML কোড দিলাম।
 
 ফাইলের নাম: `index.html`
+
+কোড বক্সের Copy আইকনে চাপ দিয়ে সম্পূর্ণ কোড কপি করবেন। GitHub-এ এখনই পুরোনো কোড মুছবেন না—আগে আমাকে জানাবেন, তারপর ধাপে ধাপে বসাব।
 
 ```html
 <!DOCTYPE html>
@@ -10,421 +12,447 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1c">
 <title>MGSML SKY AI VIDEO STUDIO</title>
 <style>
+:root{--bg:#070b16;--panel:#10182b;--panel2:#141f36;--line:#263653;--text:#f4f7ff;--muted:#9aa9c3;--cyan:#00d9ff;--blue:#367cff;--purple:#8b5cf6;--green:#25c58a;--red:#ef5570;--shadow:0 18px 50px #0005}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#080d1c;color:#fff}
-header{padding:20px;background:#111a30;text-align:center;border-bottom:1px solid #30415f}
-header h1{color:#00d9ff;font-size:24px}
-header p{color:#aab8d0;margin-top:8px}
-.container{max-width:1100px;margin:auto;padding:20px}
-.welcome{background:linear-gradient(120deg,#12336a,#25144d);padding:25px;border-radius:15px;margin-bottom:20px}
-.welcome h2{margin-bottom:10px}
-.welcome p{line-height:1.6;color:#d5e2ff}
-nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
-button{padding:12px 16px;border:0;border-radius:8px;background:#2878ff;color:white;font-weight:bold;cursor:pointer}
-nav button{background:#192744}
-nav button.active{background:#2878ff}
-.card{background:#111a30;border:1px solid #293957;padding:20px;border-radius:12px;margin-bottom:18px}
-.card h2,.card h3{margin-bottom:15px}
-label{display:block;color:#aab8d0;margin:14px 0 7px}
-input,select,textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #30415f;background:#091226;color:white;font-size:15px}
-textarea{min-height:120px;resize:vertical;line-height:1.5}
-.full{width:100%;margin-top:15px}
-.secondary{background:#293957;margin-top:10px}
-.danger{background:#a52c45;margin-top:10px}
-.small{font-size:13px;color:#aab8d0;line-height:1.6;margin-top:12px}
-.tab{display:none}
-.tab.active{display:block}
-.preview{background:#050914;border:1px solid #30415f;border-radius:10px;padding:35px;text-align:center;margin-top:15px;color:#00d9ff}
-.notice{background:#292211;border:1px solid #79602a;color:#ffe2a1;padding:14px;border-radius:9px;margin-top:15px;line-height:1.6;font-size:13px}
-.project{background:#192744;padding:15px;border-radius:9px;margin-top:12px}
-footer{text-align:center;padding:25px;color:#aab8d0;border-top:1px solid #30415f;font-size:13px}
+body{font-family:Inter,Arial,sans-serif;background:radial-gradient(circle at 80% -10%,#182b50 0,transparent 35%),var(--bg);color:var(--text);min-height:100vh}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.app{display:flex;min-height:100vh}
+.sidebar{width:245px;flex-shrink:0;background:#0b1222;border-right:1px solid var(--line);padding:22px 15px;display:flex;flex-direction:column;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;padding:4px 7px}
+.brand-mark{width:39px;height:39px;border-radius:12px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#06101f;font-weight:900;font-size:18px;box-shadow:0 8px 25px #00d9ff33}
+.brand strong{display:block;font-size:13px;letter-spacing:.7px}
+.brand small{display:block;color:var(--muted);font-size:10px;margin-top:4px;letter-spacing:1.5px}
+.nav-label{color:#64748e;font-size:10px;letter-spacing:1.5px;font-weight:700;padding:0 10px 8px}
+.nav{display:grid;gap:6px}
+.nav button{border:1px solid transparent;background:transparent;color:#aab8d0;text-align:left;padding:12px 12px;border-radius:10px;font-size:13px;display:flex;align-items:center;gap:11px;transition:.2s}
+.nav button:hover{background:#17233a;color:#fff}
+.nav button.active{background:linear-gradient(100deg,#1b3a67,#172b4c);border-color:#315887;color:#fff;box-shadow:inset 3px 0 var(--cyan)}
+.nav .ico{width:20px;text-align:center;color:var(--cyan);font-size:16px}
+.sidebar-bottom{margin-top:auto;background:#111d33;border:1px solid var(--line);border-radius:13px;padding:14px}
+.status-line{display:flex;align-items:center;gap:8px;font-size:12px}
+.dot{width:8px;height:8px;border-radius:50%;background:#64748b;display:inline-block}
+.dot.online{background:var(--green);box-shadow:0 0 10px #25c58a99}
+.dot.offline{background:var(--red)}
+.sidebar-bottom p{font-size:11px;color:var(--muted);line-height:1.5;margin-top:9px}
+.main{min-width:0;flex:1}
+.topbar{height:70px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;background:#0a1120c9;backdrop-filter:blur(14px);position:sticky;top:0;z-index:5}
+.topbar-left{display:flex;align-items:center;gap:12px}
+.topbar h2{font-size:16px;font-weight:650}
+.topbar small{color:var(--muted);font-size:11px;display:block;margin-top:4px}
+.top-actions{display:flex;align-items:center;gap:10px}
+.pill{border:1px solid var(--line);background:#111c30;color:#c5d2e8;border-radius:30px;padding:8px 12px;font-size:11px}
+.avatar-chip{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#00d9ff,#7856ed);display:grid;place-items:center;color:#06101f;font-weight:800}
+.content{max-width:1450px;margin:auto;padding:27px 30px 45px}
+.page{display:none}
+.page.active{display:block}
+.hero{padding:27px;border-radius:18px;background:linear-gradient(115deg,#102d56,#252052 70%,#18203b);border:1px solid #344a78;position:relative;overflow:hidden;margin-bottom:22px}
+.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff16;border-radius:50%;right:-60px;top:-130px;box-shadow:0 0 0 30px #ffffff08,0 0 0 60px #ffffff05}
+.eyebrow{font-size:10px;letter-spacing:2px;color:#9eeeff;font-weight:800;margin-bottom:12px}
+.hero h1{font-size:clamp(23px,3vw,34px);max-width:700px;line-height:1.18;margin-bottom:10px}
+.hero p{color:#c4d5f3;max-width:650px;line-height:1.65;font-size:13px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:19px}
+.btn{border:0;border-radius:9px;padding:11px 15px;background:linear-gradient(110deg,var(--blue),#6256e9);color:#fff;font-weight:700;font-size:12px;box-shadow:0 7px 20px #367cff25}
+.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.btn.secondary{background:#1b2a45;border:1px solid #354b6c;box-shadow:none;color:#d9e5f7}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:#cbd8eb}
+.btn.danger{background:#69283b;box-shadow:none}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.grid{display:grid;gap:16px}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:18px}
+.stat,.card{background:linear-gradient(145deg,#111b30,#0e1729);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.stat small{font-size:11px;color:var(--muted)}
+.stat strong{display:block;font-size:25px;margin:9px 0 4px}
+.stat span{font-size:10px;color:#6f829f}
+.two{grid-template-columns:1.15fr .85fr}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.card h3{font-size:15px}
+.card-head p{color:var(--muted);font-size:11px;margin-top:5px}
+.section-title{font-size:20px;margin:4px 0 7px}
+.section-sub{font-size:12px;color:var(--muted);margin-bottom:20px;line-height:1.6}
+.quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.quick button{padding:16px;text-align:left;border:1px solid var(--line);border-radius:11px;background:#14213a;color:#fff}
+.quick button:hover{border-color:#3975bb;background:#192b49}
+.quick b{display:block;font-size:12px;margin:8px 0 4px}
+.quick small{font-size:10px;color:var(--muted)}
+.quick .qico{font-size:20px;color:var(--cyan)}
+.field{margin-bottom:14px}
+label{display:block;font-size:11px;color:#aebbd0;margin:0 0 7px;font-weight:650}
+input,select,textarea{width:100%;border:1px solid #2b3d5c;background:#091326;color:#f2f6ff;border-radius:9px;padding:11px 12px;outline:none;font-size:12px}
+input:focus,select:focus,textarea:focus{border-color:#3b8cff;box-shadow:0 0 0 3px #367cff1c}
+textarea{min-height:115px;resize:vertical;line-height:1.6}
+select option{background:#101a2d}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.help{font-size:10px;color:#8293ad;line-height:1.55;margin-top:7px}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+.output{min-height:250px}
+.notice{border:1px solid #6d572c;background:#2a2416;color:#f2d99c;border-radius:10px;padding:12px;font-size:11px;line-height:1.6;margin-top:14px}
+.info{border:1px solid #28527a;background:#10253b;color:#b9ddff;border-radius:10px;padding:12px;font-size:11px;line-height:1.6;margin-top:14px}
+.success{color:#6fe0b2}
+.preview{min-height:220px;border:1px solid #2a3b59;border-radius:12px;background:radial-gradient(circle at 50% 25%,#173c66,#080f20 70%);display:grid;place-items:center;text-align:center;padding:20px;overflow:hidden}
+.preview-inner{max-width:400px}
+.preview .play{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#ffffff18;border:1px solid #ffffff3d;margin:0 auto 13px;font-size:18px}
+.preview h3{font-size:18px;margin-bottom:8px}
+.preview p{font-size:11px;color:#a9bad5;line-height:1.6}
+.scene-list{display:grid;gap:10px}
+.scene{border:1px solid var(--line);background:#111e34;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.scene strong{font-size:12px}
+.scene small{display:block;color:var(--muted);font-size:10px;margin-top:5px}
+.scene button{padding:7px 9px;font-size:10px}
+.project{border:1px solid var(--line);background:#121f35;border-radius:11px;padding:14px}
+.project h4{font-size:13px;margin-bottom:7px}
+.project p{font-size:10px;color:var(--muted);line-height:1.5}
+.project-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.project-actions button{font-size:10px;padding:8px 10px}
+.empty{padding:25px;text-align:center;color:var(--muted);font-size:12px;border:1px dashed #344765;border-radius:11px}
+.footer{padding:24px;text-align:center;color:#71829e;font-size:10px;border-top:1px solid var(--line);margin-top:30px}
+.mobile-menu{display:none}
+.file-name{font-size:10px;color:#9fb0c9;margin-top:6px}
+hr{border:0;border-top:1px solid var(--line);margin:17px 0}
+@media(max-width:950px){.sidebar{width:210px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
+@media(max-width:700px){.app{display:block}.sidebar{width:100%;height:auto;padding:12px;gap:12px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:3px}.nav-wrap{overflow-x:auto}.nav{display:flex;width:max-content}.nav-label,.sidebar-bottom{display:none}.nav button{white-space:nowrap;padding:10px;font-size:11px}.nav .ico{display:none}.topbar{height:58px;padding:0 15px}.topbar h2{font-size:13px}.topbar small{font-size:9px}.top-actions .pill{display:none}.content{padding:17px 13px 30px}.hero{padding:20px}.stats{gap:10px}.stat{padding:13px}.stat strong{font-size:21px}.three{grid-template-columns:1fr}.quick{grid-template-columns:1fr 1fr}.row{grid-template-columns:1fr}.card{padding:15px}}
 </style>
 </head>
 <body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">S</div><div><strong>MGSML SKY</strong><small>AI VIDEO STUDIO</small></div></div>
+  <div class="nav-wrap">
+    <div class="nav-label">WORKSPACE</div>
+    <nav class="nav">
+      <button class="active" data-page="dashboard"><span class="ico">▦</span>Dashboard</button>
+      <button data-page="script"><span class="ico">✎</span>AI Script</button>
+      <button data-page="avatar"><span class="ico">◉</span>Avatar Studio</button>
+      <button data-page="voice"><span class="ico">♫</span>Voice Studio</button>
+      <button data-page="studio"><span class="ico">▣</span>Video Studio</button>
+      <button data-page="projects"><span class="ico">▤</span>My Projects</button>
+    </nav>
+  </div>
+  <div class="sidebar-bottom">
+    <div class="status-line"><span class="dot" id="backendDot"></span><strong id="backendLabel">Checking backend...</strong></div>
+    <p id="backendDetail">Connecting to MGSML SKY backend.</p>
+    <button class="btn ghost" style="width:100%;margin-top:12px;padding:8px" id="checkBackend">Check connection</button>
+  </div>
+</aside>
 
-<header>
-<h1>MGSML SKY AI VIDEO STUDIO</h1>
-<p>Your Creative AI Video Studio</p>
+<main class="main">
+<header class="topbar">
+  <div class="topbar-left"><div><h2 id="pageHeading">Studio Dashboard</h2><small>Turn your ideas into video projects</small></div></div>
+  <div class="top-actions"><span class="pill">MGSML SKY WORKSPACE</span><div class="avatar-chip">M</div></div>
 </header>
 
-<div class="container">
-
-<section class="welcome">
-<h2>Welcome to MGSML SKY</h2>
-<p>Create video scripts, configure presenters, plan scenes and manage your video projects from one studio.</p>
+<div class="content">
+<section class="page active" id="dashboard">
+  <div class="hero">
+    <div class="eyebrow">CREATIVE WORKSPACE · AI VIDEO PRODUCTION</div>
+    <h1>Create. Produce. Inspire.</h1>
+    <p>Build your video ideas with scripts, presenter settings, voice previews and scene planning in one professional workspace.</p>
+    <div class="hero-actions"><button class="btn" data-go="script">＋ Create New Project</button><button class="btn secondary" data-go="studio">Open Video Studio</button></div>
+  </div>
+  <div class="grid stats">
+    <div class="stat"><small>Saved Projects</small><strong id="statProjects">0</strong><span>Stored on this device</span></div>
+    <div class="stat"><small>Scenes Created</small><strong id="statScenes">0</strong><span>Across saved projects</span></div>
+    <div class="stat"><small>Script Workspace</small><strong>Ready</strong><span>Draft and organize scripts</span></div>
+    <div class="stat"><small>Backend Status</small><strong id="statBackend">Checking</strong><span id="statBackendSub">Connection test</span></div>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <div class="card-head"><div><h3>Quick Start</h3><p>Choose a workspace to continue.</p></div></div>
+      <div class="quick">
+        <button data-go="script"><span class="qico">✎</span><b>AI Script Writer</b><small>Prepare your video script</small></button>
+        <button data-go="avatar"><span class="qico">◉</span><b>Avatar Studio</b><small>Configure your presenter</small></button>
+        <button data-go="voice"><span class="qico">♫</span><b>Voice Studio</b><small>Preview browser voices</small></button>
+        <button data-go="studio"><span class="qico">▣</span><b>Video Studio</b><small>Plan scenes and format</small></button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h3>Studio Readiness</h3><p>Current service connection.</p></div><span class="pill">SYSTEM</span></div>
+      <div class="status-line"><span class="dot" id="dashboardDot"></span><strong id="dashboardBackend">Checking backend...</strong></div>
+      <p class="help" id="dashboardBackendText">The studio is checking the backend health endpoint.</p>
+      <hr>
+      <p class="help">Your projects are saved locally in this browser. AI generation and final video rendering will be enabled after the required services are connected.</p>
+      <button class="btn secondary" id="dashboardCheck">Refresh connection status</button>
+    </div>
+  </div>
 </section>
 
-<nav>
-<button class="active" onclick="openTab('dashboard',this)">Dashboard</button>
-<button onclick="openTab('script',this)">AI Script</button>
-<button onclick="openTab('avatar',this)">Avatar</button>
-<button onclick="openTab('studio',this)">Video Studio</button>
-<button onclick="openTab('projects',this)">My Projects</button>
-</nav>
-
-<section id="dashboard" class="tab active">
-<div class="card">
-<h2>Studio Dashboard</h2>
-<p class="small">Welcome to your MGSML SKY AI Video Studio.</p>
-<button class="full" onclick="openTabById('script')">Create Video Script</button>
-<button class="full" onclick="openTabById('avatar')">Configure Avatar</button>
-<button class="full" onclick="openTabById('studio')">Open Video Studio</button>
-<button class="full" onclick="openTabById('projects')">My Saved Projects</button>
-</div>
-<div class="notice">
-This is the first front-end version. Real AI video generation, talking avatars, voice generation and MP4 rendering require an AI API and a video-processing backend.
-</div>
+<section class="page" id="script">
+  <h2 class="section-title">AI Script Writer</h2><p class="section-sub">Create and organize a video script. The current draft helper uses your input and selected format; it is not yet connected to a generative AI model.</p>
+  <div class="grid two">
+    <div class="card">
+      <div class="field"><label for="videoTitle">VIDEO TITLE</label><input id="videoTitle" placeholder="Enter your video title"></div>
+      <div class="field"><label for="videoTopic">VIDEO TOPIC / KEY DETAILS</label><textarea id="videoTopic" placeholder="Describe what your video should communicate..."></textarea></div>
+      <div class="row">
+        <div class="field"><label for="scriptLanguage">LANGUAGE</label><select id="scriptLanguage"><option>English</option><option>Bengali</option><option>Hindi</option></select></div>
+        <div class="field"><label for="scriptStyle">VIDEO STYLE</label><select id="scriptStyle"><option>Professional Announcement</option><option>Promotional Video</option><option>Educational Video</option><option>Motivational Video</option><option>News Presentation</option><option>Social Media Short</option></select></div>
+      </div>
+      <div class="field"><label for="scriptDuration">TARGET DURATION</label><select id="scriptDuration"><option value="30 seconds">30 Seconds</option><option value="1 minute">1 Minute</option><option value="2 minutes">2 Minutes</option><option value="5 minutes">5 Minutes</option></select></div>
+      <div class="actions"><button class="btn" id="generateScript">Generate Draft</button><button class="btn secondary" id="saveFromScript">Save Project</button></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h3>Script Output</h3><p>Your editable script draft.</p></div><span class="pill">EDITOR</span></div>
+      <textarea id="scriptOutput" class="output" placeholder="Your script draft will appear here..."></textarea>
+      <div class="actions"><button class="btn secondary" id="copyScript">Copy Script</button><button class="btn ghost" id="downloadScript">Download TXT</button></div>
+      <p class="help">You can edit the generated draft before saving it to your project.</p>
+    </div>
+  </div>
 </section>
 
-<section id="script" class="tab">
-<div class="card">
-<h2>AI Script Writer</h2>
-
-<label>Video Title</label>
-<input id="title" placeholder="Enter your video title">
-
-<label>Video Topic</label>
-<textarea id="topic" placeholder="Describe your video topic"></textarea>
-
-<label>Language</label>
-<select id="language">
-<option>English</option>
-<option>Bengali</option>
-<option>Hindi</option>
-</select>
-
-<label>Video Style</label>
-<select id="style">
-<option>Professional Announcement</option>
-<option>Promotional Video</option>
-<option>Educational Video</option>
-<option>Motivational Video</option>
-<option>News Presentation</option>
-</select>
-
-<label>Video Duration</label>
-<select id="duration">
-<option>30 Seconds</option>
-<option>1 Minute</option>
-<option>2 Minutes</option>
-<option>5 Minutes</option>
-</select>
-
-<button class="full" onclick="generateScript()">Generate Script</button>
-
-<label>Generated Script</label>
-<textarea id="output" placeholder="Your script will appear here"></textarea>
-
-<button class="full" onclick="copyScript()">Copy Script</button>
-<button class="full secondary" onclick="saveProject()">Save Project</button>
-<button class="full secondary" onclick="downloadScript()">Download TXT</button>
-
-<p class="small">This version creates a basic script template. Connect an AI service for genuine AI-generated scripts.</p>
-</div>
+<section class="page" id="avatar">
+  <h2 class="section-title">Avatar Studio</h2><p class="section-sub">Set up the presenter profile for your planned video. These settings are saved locally and are not yet connected to an avatar-rendering provider.</p>
+  <div class="grid two">
+    <div class="card">
+      <div class="field"><label for="presenterType">PRESENTER TYPE</label><select id="presenterType"><option>Professional Male Presenter</option><option>Professional Female Presenter</option><option>Business Presenter</option><option>News Presenter</option><option>Custom Avatar</option></select></div>
+      <div class="field"><label for="presenterAppearance">APPEARANCE</label><select id="presenterAppearance"><option>Professional Suit</option><option>Business Casual</option><option>Modern Outfit</option><option>Traditional Outfit</option></select></div>
+      <div class="field"><label for="presenterAction">PRESENTER ACTION</label><select id="presenterAction"><option>Standing and Speaking</option><option>Walking and Speaking</option><option>Hand Gestures</option><option>Presenting on Screen</option></select></div>
+      <div class="field"><label for="presenterBackground">PRESENTER BACKGROUND</label><select id="presenterBackground"><option>Modern Technology Studio</option><option>Corporate Office</option><option>News Studio</option><option>Minimal Dark Stage</option></select></div>
+      <button class="btn" id="saveAvatar">Save Avatar Settings</button><p class="help" id="avatarMessage"></p>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h3>Presenter Preview</h3><p>Configuration preview only.</p></div></div>
+      <div class="preview"><div class="preview-inner"><div class="play">◉</div><h3 id="avatarPreviewTitle">Professional Male Presenter</h3><p id="avatarPreviewText">Professional Suit · Standing and Speaking</p></div></div>
+      <div class="info">A real talking avatar requires a connected avatar generation service. This panel currently previews your selected configuration.</div>
+    </div>
+  </div>
 </section>
 
-<section id="avatar" class="tab">
-<div class="card">
-<h2>Avatar Settings</h2>
-
-<label>Presenter Type</label>
-<select id="presenter">
-<option>Professional Male Presenter</option>
-<option>Professional Female Presenter</option>
-<option>Business Presenter</option>
-<option>News Presenter</option>
-<option>Custom Avatar</option>
-</select>
-
-<label>Appearance</label>
-<select id="appearance">
-<option>Professional Suit</option>
-<option>Business Casual</option>
-<option>Modern Outfit</option>
-<option>Traditional Outfit</option>
-</select>
-
-<label>Avatar Action</label>
-<select id="action">
-<option>Standing and Speaking</option>
-<option>Walking and Speaking</option>
-<option>Hand Gestures</option>
-<option>Presenting on Screen</option>
-</select>
-
-<label>Voice Style</label>
-<select id="voice">
-<option>Professional</option>
-<option>Friendly</option>
-<option>Energetic</option>
-<option>Calm</option>
-</select>
-
-<button class="full" onclick="saveAvatar()">Save Avatar Settings</button>
-<p id="avatarMessage" class="small"></p>
-</div>
+<section class="page" id="voice">
+  <h2 class="section-title">Voice Studio</h2><p class="section-sub">Preview voices available in your browser. Availability and language support depend on your device and browser.</p>
+  <div class="grid two">
+    <div class="card">
+      <div class="field"><label for="voiceText">TEXT TO SPEAK</label><textarea id="voiceText" placeholder="Type or paste your narration here...">Welcome to MGSML SKY. Turn your creative ideas into inspiring videos.</textarea></div>
+      <div class="row">
+        <div class="field"><label for="voiceLanguage">LANGUAGE</label><select id="voiceLanguage"><option value="en">English</option><option value="bn">Bengali</option><option value="hi">Hindi</option></select></div>
+        <div class="field"><label for="voiceSelect">AVAILABLE VOICE</label><select id="voiceSelect"><option value="">Loading available voices...</option></select></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="voiceRate">SPEAKING RATE</label><input id="voiceRate" type="range" min="0.7" max="1.3" step="0.1" value="1"></div>
+        <div class="field"><label for="voicePitch">VOICE PITCH</label><input id="voicePitch" type="range" min="0.7" max="1.3" step="0.1" value="1"></div>
+      </div>
+      <div class="actions"><button class="btn" id="previewVoice">▶ Preview Voice</button><button class="btn secondary" id="stopVoice">Stop</button></div>
+      <p class="help" id="voiceMessage">Uses the built-in speech feature of your browser. It does not create a downloadable voice file.</p>
+    </div>
+    <div class="card">
+      <h3>Voice Service Status</h3><div class="preview" style="min-height:175px;margin-top:15px"><div class="preview-inner"><div class="play">♫</div><h3>Voice Preview</h3><p>Listen to the selected browser voice before planning your narration.</p></div></div>
+      <div class="notice">Cloud AI voice generation and audio file export are not connected yet. Browser voice preview is a local convenience feature only.</div>
+    </div>
+  </div>
 </section>
 
-<section id="studio" class="tab">
-<div class="card">
-<h2>Video Studio</h2>
-<div class="preview">
-<h2>VIDEO PREVIEW</h2>
-<p>Your generated video preview will appear here.</p>
-</div>
-
-<label>Video Format</label>
-<select id="format">
-<option>16:9 Landscape</option>
-<option>9:16 Vertical</option>
-<option>1:1 Square</option>
-</select>
-
-<label>Background</label>
-<select id="background">
-<option>Modern Technology</option>
-<option>Corporate Office</option>
-<option>Digital Blue</option>
-<option>News Studio</option>
-</select>
-
-<label>Subtitles</label>
-<select id="subtitles">
-<option>Enable Subtitles</option>
-<option>Disable Subtitles</option>
-</select>
-
-<label>Background Music</label>
-<select id="music">
-<option>Corporate Music</option>
-<option>Technology Music</option>
-<option>Motivational Music</option>
-<option>No Music</option>
-</select>
-
-<label>Upload Logo</label>
-<input type="file" id="logo" accept="image/*">
-
-<label>Upload Background Image</label>
-<input type="file" id="backgroundImage" accept="image/*">
-
-<button class="full" onclick="saveVideoSettings()">Save Video Settings</button>
-<p id="videoMessage" class="small"></p>
-
-<div class="notice">Actual video generation and MP4 export require a connected video rendering service. They are not active yet.</div>
-</div>
+<section class="page" id="studio">
+  <h2 class="section-title">Video Studio</h2><p class="section-sub">Arrange your video format, visual direction, scenes and subtitles. Final MP4 rendering will be enabled after a compatible rendering service is connected.</p>
+  <div class="grid two">
+    <div class="card">
+      <div class="card-head"><div><h3>Video Canvas</h3><p>Project preview area</p></div><span class="pill">PREVIEW</span></div>
+      <div class="preview" id="videoPreview"><div class="preview-inner"><div class="play">▶</div><h3 id="previewVideoTitle">Your Video Preview</h3><p id="previewVideoText">Add a title and scenes to plan your video.</p></div></div>
+      <div class="row" style="margin-top:15px">
+        <div class="field"><label for="videoFormat">ASPECT RATIO</label><select id="videoFormat"><option>16:9 Landscape</option><option>9:16 Vertical</option><option>1:1 Square</option></select></div>
+        <div class="field"><label for="videoQuality">TARGET QUALITY</label><select id="videoQuality"><option>1080p Full HD</option><option>720p HD</option><option>4K Ultra HD (planned)</option></select></div>
+      </div>
+      <div class="field"><label for="visualStyle">VISUAL STYLE</label><select id="visualStyle"><option>Dark Cinematic</option><option>Modern Technology</option><option>Corporate Office</option><option>Digital Blue</option><option>News Studio</option></select></div>
+      <div class="field"><label for="subtitleMode">SUBTITLES</label><select id="subtitleMode"><option>Enable Subtitles</option><option>Disable Subtitles</option></select></div>
+      <div class="field"><label for="musicStyle">BACKGROUND MUSIC</label><select id="musicStyle"><option>No Music</option><option>Corporate Music</option><option>Technology Music</option><option>Motivational Music</option></select></div>
+      <div class="field"><label for="brandLogo">UPLOAD BRAND LOGO</label><input type="file" id="brandLogo" accept="image/*"><div class="file-name" id="logoName">No logo selected</div></div>
+      <div class="field"><label for="backgroundImage">UPLOAD BACKGROUND IMAGE</label><input type="file" id="backgroundImage" accept="image/*"><div class="file-name" id="backgroundName">No image selected</div></div>
+      <button class="btn secondary" id="saveVideoSettings">Save Video Settings</button><p class="help" id="videoMessage"></p>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h3>Scene Builder</h3><p>Create a sequence for your video.</p></div><span class="pill" id="sceneCount">0 SCENES</span></div>
+      <div class="field"><label for="sceneTitle">SCENE TITLE</label><input id="sceneTitle" placeholder="Example: Opening introduction"></div>
+      <div class="field"><label for="sceneText">SCENE NARRATION / DESCRIPTION</label><textarea id="sceneText" placeholder="What should viewers see or hear in this scene?"></textarea></div>
+      <div class="row">
+        <div class="field"><label for="sceneDuration">DURATION</label><select id="sceneDuration"><option>5 seconds</option><option>10 seconds</option><option>15 seconds</option><option>20 seconds</option></select></div>
+        <div class="field"><label for="sceneVisual">VISUAL TYPE</label><select id="sceneVisual"><option>Presenter</option><option>Image</option><option>Title Card</option><option>Supporting Scene</option></select></div>
+      </div>
+      <button class="btn" id="addScene">＋ Add Scene</button>
+      <hr><div id="sceneList" class="scene-list"><div class="empty">No scenes added yet. Create your first scene above.</div></div>
+      <div class="notice">Scene planning is available now. Automatic AI scene generation and final MP4 rendering are not active until the rendering backend is integrated.</div>
+      <button class="btn" style="width:100%;margin-top:14px" disabled title="Rendering service is not connected yet">MP4 Export — Coming After Renderer Setup</button>
+    </div>
+  </div>
 </section>
 
-<section id="projects" class="tab">
-<div class="card">
-<h2>My Projects</h2>
-<div id="projectList">
-<p class="small">No saved projects yet.</p>
-</div>
-<button class="full danger" onclick="clearProjects()">Delete All Projects</button>
-</div>
+<section class="page" id="projects">
+  <div class="card-head"><div><h2 class="section-title">My Projects</h2><p class="section-sub" style="margin:5px 0 0">Your projects saved on this device.</p></div><button class="btn secondary" data-go="script">＋ New Project</button></div>
+  <div id="projectList" class="grid three"><div class="empty">No saved projects yet.</div></div>
 </section>
 
+<div class="footer"><strong>MGSML SKY AI VIDEO STUDIO</strong><br>© 2026 MGSML SKY · Creative tools for video production</div>
 </div>
-
-<footer>
-<strong>MGSML SKY AI VIDEO STUDIO</strong><br>
-© 2026 MGSML SKY. All Rights Reserved.
-</footer>
+</main>
+</div>
 
 <script>
-function openTab(id,button){
-document.querySelectorAll('.tab').forEach(function(tab){
-tab.classList.remove('active');
+const BACKEND_URL = "https://mgsml-sky-ai-video-studio-backend.mgsmlskyvideo.workers.dev";
+const HEALTH_URL = BACKEND_URL + "/api/health";
+let scenes = [];
+let selectedLogoName = "";
+let selectedBackgroundName = "";
+
+const $ = id => document.getElementById(id);
+function showPage(id){
+  document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));
+  document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));
+  const names={dashboard:"Studio Dashboard",script:"AI Script Writer",avatar:"Avatar Studio",voice:"Voice Studio",studio:"Video Studio",projects:"My Projects"};
+  $("pageHeading").textContent=names[id]||"MGSML SKY";
+  if(id==="projects") renderProjects();
+  if(id==="studio") renderScenes();
+}
+document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.go)));
+
+async function checkBackend(){
+  const dot=$("backendDot"), dashDot=$("dashboardDot");
+  $("backendLabel").textContent="Checking backend...";
+  $("backendDetail").textContent="Contacting health endpoint.";
+  $("dashboardBackend").textContent="Checking backend...";
+  try{
+    const response=await fetch(HEALTH_URL,{method:"GET",cache:"no-store"});
+    if(!response.ok) throw new Error("HTTP "+response.status);
+    const data=await response.json();
+    if(data.success!==true) throw new Error("Health response was not successful");
+    dot.className="dot online";dashDot.className="dot online";
+    $("backendLabel").textContent="Backend Online";
+    $("backendDetail").textContent="MGSML SKY Backend responded successfully.";
+    $("dashboardBackend").textContent="Online";
+    $("dashboardBackendText").textContent="The backend health endpoint is responding successfully.";
+    $("statBackend").textContent="Online";$("statBackendSub").textContent="Health check successful";
+  }catch(error){
+    dot.className="dot offline";dashDot.className="dot offline";
+    $("backendLabel").textContent="Connection unavailable";
+    $("backendDetail").textContent="Could not reach the backend. Check your internet connection.";
+    $("dashboardBackend").textContent="Unavailable";
+    $("dashboardBackendText").textContent="The health check could not be completed. You can retry.";
+    $("statBackend").textContent="Offline";$("statBackendSub").textContent="Retry connection";
+  }
+}
+$("checkBackend").addEventListener("click",checkBackend);
+$("dashboardCheck").addEventListener("click",checkBackend);
+
+function makeScript(){
+  const title=$("videoTitle").value.trim(),topic=$("videoTopic").value.trim();
+  if(!title||!topic){alert("Please enter a video title and topic details.");return;}
+  const lang=$("scriptLanguage").value,style=$("scriptStyle").value,duration=$("scriptDuration").value;
+  let result;
+  if(lang==="Bengali"){
+    result="VIDEO TITLE: "+title+"\nSTYLE: "+style+"\nDURATION: "+duration+"\n\nসবাইকে স্বাগতম।\n\n"+topic+"\n\nআরও আপডেট পেতে আমাদের সঙ্গে যুক্ত থাকুন।\n\nধন্যবাদ।";
+  }else if(lang==="Hindi"){
+    result="VIDEO TITLE: "+title+"\nSTYLE: "+style+"\nDURATION: "+duration+"\n\nनमस्कार दोस्तों!\n\n"+topic+"\n\nअधिक अपडेट के लिए हमारे साथ जुड़े रहें।\n\nधन्यवाद।";
+  }else{
+    result="VIDEO TITLE: "+title+"\nSTYLE: "+style+"\nDURATION: "+duration+"\n\nHello everyone, and welcome!\n\n"+topic+"\n\nStay connected for more updates and announcements.\n\nThank you for watching.";
+  }
+  $("scriptOutput").value=result;
+  $("previewVideoTitle").textContent=title;
+  $("previewVideoText").textContent=style+" · "+duration;
+}
+$("generateScript").addEventListener("click",makeScript);
+$("copyScript").addEventListener("click",async()=>{
+  const text=$("scriptOutput").value;if(!text){alert("There is no script to copy.");return;}
+  try{await navigator.clipboard.writeText(text);alert("Script copied.");}
+  catch(e){$("scriptOutput").select();document.execCommand("copy");alert("Script copied.");}
 });
-document.querySelectorAll('nav button').forEach(function(btn){
-btn.classList.remove('active');
+$("downloadScript").addEventListener("click",()=>{
+  const text=$("scriptOutput").value;if(!text){alert("Please create a script first.");return;}
+  downloadBlob(new Blob([text],{type:"text/plain;charset=utf-8"}),"MGSML-SKY-Script.txt");
 });
-document.getElementById(id).classList.add('active');
-if(button){button.classList.add('active');}
-if(id==='projects'){loadProjects();}
+function downloadBlob(blob,name){
+  const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
-
-function openTabById(id){
-var buttons=document.querySelectorAll('nav button');
-buttons.forEach(function(btn){
-if(btn.getAttribute('onclick').includes("'"+id+"'")){
-openTab(id,btn);
+function getProjects(){try{return JSON.parse(localStorage.getItem("mgsmlProjects")||"[]");}catch(e){return [];}}
+function saveProjects(list){localStorage.setItem("mgsmlProjects",JSON.stringify(list));updateStats();}
+function collectProject(){
+  return {title:$("videoTitle").value.trim()||"Untitled Project",script:$("scriptOutput").value,topic:$("videoTopic").value,language:$("scriptLanguage").value,style:$("scriptStyle").value,duration:$("scriptDuration").value,scenes:scenes,avatar:readAvatar(),video:readVideoSettings(),date:new Date().toLocaleString()};
 }
+function saveCurrentProject(){
+  const project=collectProject();if(!project.script.trim()&&!project.topic.trim()&&scenes.length===0){alert("Add a script, topic or scene before saving.");return;}
+  const list=getProjects();list.push(project);saveProjects(list);alert("Project saved on this device.");renderProjects();
+}
+$("saveFromScript").addEventListener("click",saveCurrentProject);
+function renderProjects(){
+  const list=getProjects(),root=$("projectList");root.innerHTML="";
+  if(!list.length){root.innerHTML='<div class="empty">No saved projects yet. Create a script or scene and save your first project.</div>';updateStats();return;}
+  list.slice().reverse().forEach((p,reverseIndex)=>{
+    const index=list.length-1-reverseIndex,card=document.createElement("div");card.className="project";
+    const h=document.createElement("h4");h.textContent=p.title||"Untitled Project";
+    const meta=document.createElement("p");meta.textContent=(p.date||"Saved project")+" · "+((p.scenes||[]).length)+" scenes";
+    const actions=document.createElement("div");actions.className="project-actions";
+    const open=document.createElement("button");open.className="btn secondary";open.textContent="Open";open.onclick=()=>openProject(index);
+    const del=document.createElement("button");del.className="btn danger";del.textContent="Delete";del.onclick=()=>deleteProject(index);
+    actions.append(open,del);card.append(h,meta,actions);root.append(card);
+  });updateStats();
+}
+function openProject(index){
+  const p=getProjects()[index];if(!p)return;
+  $("videoTitle").value=p.title||"";$("videoTopic").value=p.topic||"";$("scriptOutput").value=p.script||"";
+  if(p.language)$("scriptLanguage").value=p.language;if(p.style)$("scriptStyle").value=p.style;if(p.duration)$("scriptDuration").value=p.duration;
+  scenes=Array.isArray(p.scenes)?p.scenes:[];
+  if(p.avatar)applyAvatar(p.avatar);if(p.video)applyVideoSettings(p.video);
+  $("previewVideoTitle").textContent=p.title||"Your Video Preview";renderScenes();showPage("script");alert("Project opened.");
+}
+function deleteProject(index){if(!confirm("Delete this project?"))return;const list=getProjects();list.splice(index,1);saveProjects(list);renderProjects();}
+function updateStats(){
+  const p=getProjects();$("statProjects").textContent=p.length;
+  $("statScenes").textContent=p.reduce((n,x)=>n+((x.scenes||[]).length),0);
+}
+function readAvatar(){return {type:$("presenterType").value,appearance:$("presenterAppearance").value,action:$("presenterAction").value,background:$("presenterBackground").value};}
+function applyAvatar(a){$("presenterType").value=a.type||$("presenterType").value;$("presenterAppearance").value=a.appearance||$("presenterAppearance").value;$("presenterAction").value=a.action||$("presenterAction").value;$("presenterBackground").value=a.background||$("presenterBackground").value;updateAvatarPreview();}
+function updateAvatarPreview(){$("avatarPreviewTitle").textContent=$("presenterType").value;$("avatarPreviewText").textContent=$("presenterAppearance").value+" · "+$("presenterAction").value;}
+["presenterType","presenterAppearance","presenterAction"].forEach(id=>$(id).addEventListener("change",updateAvatarPreview));
+$("saveAvatar").addEventListener("click",()=>{localStorage.setItem("mgsmlAvatarV2",JSON.stringify(readAvatar()));$("avatarMessage").textContent="Avatar settings saved on this device.";});
+function readVideoSettings(){return {format:$("videoFormat").value,quality:$("videoQuality").value,visual:$("visualStyle").value,subtitles:$("subtitleMode").value,music:$("musicStyle").value};}
+function applyVideoSettings(v){$("videoFormat").value=v.format||$("videoFormat").value;$("videoQuality").value=v.quality||$("videoQuality").value;$("visualStyle").value=v.visual||$("visualStyle").value;$("subtitleMode").value=v.subtitles||$("subtitleMode").value;$("musicStyle").value=v.music||$("musicStyle").value;}
+$("saveVideoSettings").addEventListener("click",()=>{localStorage.setItem("mgsmlVideoSettingsV2",JSON.stringify(readVideoSettings()));$("videoMessage").textContent="Video settings saved on this device.";});
+$("addScene").addEventListener("click",()=>{
+  const title=$("sceneTitle").value.trim(),text=$("sceneText").value.trim();
+  if(!title||!text){alert("Enter a scene title and narration or description.");return;}
+  scenes.push({title,text,duration:$("sceneDuration").value,visual:$("sceneVisual").value});
+  $("sceneTitle").value="";$("sceneText").value="";renderScenes();
 });
+function renderScenes(){
+  const root=$("sceneList");root.innerHTML="";$("sceneCount").textContent=scenes.length+" SCENES";
+  if(!scenes.length){root.innerHTML='<div class="empty">No scenes added yet. Create your first scene above.</div>';return;}
+  scenes.forEach((s,i)=>{
+    const item=document.createElement("div");item.className="scene";
+    const info=document.createElement("div");const title=document.createElement("strong");title.textContent=(i+1)+". "+s.title;
+    const desc=document.createElement("small");desc.textContent=s.visual+" · "+s.duration+" · "+s.text;
+    info.append(title,desc);const del=document.createElement("button");del.className="btn danger";del.textContent="Remove";del.onclick=()=>{scenes.splice(i,1);renderScenes();};item.append(info,del);root.append(item);
+  });
 }
-
-function generateScript(){
-var title=document.getElementById('title').value.trim();
-var topic=document.getElementById('topic').value.trim();
-var language=document.getElementById('language').value;
-var style=document.getElementById('style').value;
-var duration=document.getElementById('duration').value;
-
-if(!title || !topic){
-alert('Please enter the video title and topic.');
-return;
+$("brandLogo").addEventListener("change",e=>{selectedLogoName=e.target.files[0]?.name||"";$("logoName").textContent=selectedLogoName||"No logo selected";});
+$("backgroundImage").addEventListener("change",e=>{selectedBackgroundName=e.target.files[0]?.name||"";$("backgroundName").textContent=selectedBackgroundName||"No image selected";});
+function loadVoices(){
+  if(!("speechSynthesis" in window)){ $("voiceSelect").innerHTML="<option>Speech preview unavailable</option>";$("voiceMessage").textContent="This browser does not support built-in speech preview.";return;}
+  const voices=speechSynthesis.getVoices();const select=$("voiceSelect");const previous=select.value;select.innerHTML="";
+  const lang=$("voiceLanguage").value;
+  const matching=voices.filter(v=>v.lang.toLowerCase().startsWith(lang));
+  (matching.length?matching:voices).forEach(v=>{const o=document.createElement("option");o.value=v.name;o.textContent=v.name+" ("+v.lang+")";select.append(o);});
+  if(previous&&[...select.options].some(o=>o.value===previous))select.value=previous;
+  if(!select.options.length)select.innerHTML="<option value=''>No voices available</option>";
 }
-
-var script='';
-
-if(language==='English'){
-script='VIDEO TITLE: '+title+
-'\nSTYLE: '+style+
-'\nDURATION: '+duration+
-'\n\nHello everyone!\n\nWelcome to MGSML SKY.\n\n'+
-topic+
-'\n\nStay connected with MGSML SKY for more updates and announcements.\n\nThank you for watching!';
-}else if(language==='Bengali'){
-script='ভিডিওর নাম: '+title+
-'\nধরন: '+style+
-'\nসময়: '+duration+
-'\n\nসবাইকে স্বাগতম MGSML SKY-তে।\n\n'+
-topic+
-'\n\nআরও আপডেট পেতে MGSML SKY-এর সঙ্গে যুক্ত থাকুন।\n\nধন্যবাদ।';
-}else{
-script='वीडियो का नाम: '+title+
-'\nशैली: '+style+
-'\nसमय: '+duration+
-'\n\nनमस्कार दोस्तों! MGSML SKY में आपका स्वागत है।\n\n'+
-topic+
-'\n\nअधिक जानकारी के लिए MGSML SKY से जुड़े रहें।\n\nधन्यवाद।';
-}
-
-document.getElementById('output').value=script;
-}
-
-function copyScript(){
-var output=document.getElementById('output');
-if(!output.value){
-alert('Generate a script first.');
-return;
-}
-output.select();
-document.execCommand('copy');
-alert('Script copied.');
-}
-
-function saveProject(){
-var title=document.getElementById('title').value.trim();
-var script=document.getElementById('output').value;
-
-if(!title || !script){
-alert('Please generate a script first.');
-return;
-}
-
-var projects=JSON.parse(localStorage.getItem('mgsmlProjects')||'[]');
-projects.push({
-title:title,
-script:script,
-date:new Date().toLocaleString()
+if("speechSynthesis" in window){speechSynthesis.onvoiceschanged=loadVoices;}
+$("voiceLanguage").addEventListener("change",loadVoices);
+$("previewVoice").addEventListener("click",()=>{
+  const text=$("voiceText").value.trim();if(!text){alert("Enter narration text first.");return;}
+  if(!("speechSynthesis" in window)){alert("Speech preview is not supported by this browser.");return;}
+  speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(text);
+  const chosen=speechSynthesis.getVoices().find(v=>v.name===$("voiceSelect").value);if(chosen)utterance.voice=chosen;
+  utterance.rate=Number($("voiceRate").value);utterance.pitch=Number($("voicePitch").value);
+  utterance.onstart=()=>{$("voiceMessage").textContent="Playing browser voice preview...";};
+  utterance.onend=()=>{$("voiceMessage").textContent="Voice preview finished.";};
+  utterance.onerror=()=>{$("voiceMessage").textContent="Voice preview could not be played.";};
+  speechSynthesis.speak(utterance);
 });
-localStorage.setItem('mgsmlProjects',JSON.stringify(projects));
-alert('Project saved successfully.');
-}
-
-function downloadScript(){
-var script=document.getElementById('output').value;
-if(!script){
-alert('Generate a script first.');
-return;
-}
-var blob=new Blob([script],{type:'text/plain'});
-var url=URL.createObjectURL(blob);
-var link=document.createElement('a');
-link.href=url;
-link.download='MGSML-SKY-Script.txt';
-link.click();
-URL.revokeObjectURL(url);
-}
-
-function loadProjects(){
-var projects=JSON.parse(localStorage.getItem('mgsmlProjects')||'[]');
-var list=document.getElementById('projectList');
-list.innerHTML='';
-
-if(projects.length===0){
-list.innerHTML='<p class="small">No saved projects yet.</p>';
-return;
-}
-
-projects.forEach(function(project,index){
-var item=document.createElement('div');
-item.className='project';
-
-var heading=document.createElement('h3');
-heading.textContent=project.title;
-
-var date=document.createElement('p');
-date.className='small';
-date.textContent=project.date;
-
-var open=document.createElement('button');
-open.textContent='Open Script';
-open.className='full';
-open.onclick=function(){
-document.getElementById('title').value=project.title;
-document.getElementById('output').value=project.script;
-openTabById('script');
-};
-
-var remove=document.createElement('button');
-remove.textContent='Delete';
-remove.className='full danger';
-remove.onclick=function(){
-deleteProject(index);
-};
-
-item.appendChild(heading);
-item.appendChild(date);
-item.appendChild(open);
-item.appendChild(remove);
-list.appendChild(item);
-});
-}
-
-function deleteProject(index){
-var projects=JSON.parse(localStorage.getItem('mgsmlProjects')||'[]');
-projects.splice(index,1);
-localStorage.setItem('mgsmlProjects',JSON.stringify(projects));
-loadProjects();
-}
-
-function clearProjects(){
-if(confirm('Delete all saved projects?')){
-localStorage.removeItem('mgsmlProjects');
-loadProjects();
-}
-}
-
-function saveAvatar(){
-var settings={
-presenter:document.getElementById('presenter').value,
-appearance:document.getElementById('appearance').value,
-action:document.getElementById('action').value,
-voice:document.getElementById('voice').value
-};
-localStorage.setItem('mgsmlAvatar',JSON.stringify(settings));
-document.getElementById('avatarMessage').textContent='Avatar settings saved in this browser.';
-}
-
-function saveVideoSettings(){
-var settings={
-format:document.getElementById('format').value,
-background:document.getElementById('background').value,
-subtitles:document.getElementById('subtitles').value,
-music:document.getElementById('music').value
-};
-localStorage.setItem('mgsmlVideoSettings',JSON.stringify(settings));
-document.getElementById('videoMessage').textContent='Video settings saved in this browser.';
-}
+$("stopVoice").addEventListener("click",()=>{if("speechSynthesis" in window)speechSynthesis.cancel();$("voiceMessage").textContent="Voice preview stopped.";});
+loadVoices();updateStats();renderScenes();checkBackend();
 </script>
-
 </body>
 </html>
 ```
 
-এটি সম্পূর্ণ HTML ফাইল। কপি করে GitHub-এর `index.html`-এ বসান।
+এই সংস্করণে Dashboard, Script Writer-এর প্রাথমিক ড্রাফট, Avatar Settings, Browser Voice Preview, Scene Builder ও Local Projects আছে। প্রকৃত AI Avatar generation এবং MP4 export এখনো সংযুক্ত নয়।
+
+এখন শুধু বলুন—সম্পূর্ণ কোডটি কপি করতে পেরেছেন কি না। তারপর GitHub-এ বসানোর পরের ধাপটি বলব।
